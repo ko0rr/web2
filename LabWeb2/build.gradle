@@ -1,0 +1,39 @@
+plugins {
+    id 'java'
+    id 'war'  // ← Добавьте эту строку
+}
+
+group = 'org.example'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    compileOnly 'org.projectlombok:lombok:1.18.20'
+    annotationProcessor 'org.projectlombok:lombok:1.18.20'
+
+    implementation 'org.apache.logging.log4j:log4j-api:2.23.1'
+    implementation 'org.apache.logging.log4j:log4j-core:2.23.1'
+    implementation 'org.apache.logging.log4j:log4j-web:2.23.1'
+
+    compileOnly 'jakarta.servlet:jakarta.servlet-api:5.0.0'
+
+    // Добавьте зависимости для веб-приложения если нужно
+    implementation 'jakarta.servlet.jsp.jstl:jakarta.servlet.jsp.jstl-api:3.0.0'
+}
+
+// Настройка WAR
+war {
+    archiveFileName = 'myapp.war'
+    // Убедитесь что web.xml не обязателен (используем аннотации)
+}
+
+test {
+    useJUnitPlatform()
+}

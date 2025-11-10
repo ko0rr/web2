@@ -1,0 +1,292 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    background: #f4f4f4 linear-gradient(90deg, #a1c4fd 10%, #c2e9fb 100%);
+    min-height: 100vh;
+}
+
+.header {
+    font-family: fantasy;
+    color: #2c3e50;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: #ecf0f1;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+h3 {
+    color: #2c3e50;
+    text-align: center;
+    margin: 30px 0 20px 0;
+    font-size: 22px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+/* Контейнер для графика */
+.graph-container {
+    text-align: center;
+    margin: 30px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.graph-container h3 {
+    margin-top: 0;
+    border-bottom: none;
+    color: #495057;
+}
+
+/* Таблицы */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+table th {
+    background-color: #3498db;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+table td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ecf0f1;
+    transition: background-color 0.3s;
+}
+
+table tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Стили для результатов */
+table tr:first-child td {
+    font-weight: bold;
+    background-color: #f8f9fa;
+}
+
+/* График */
+#graph {
+    display: block;
+    margin: 15px auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    border: 2px solid #bdc3c7;
+}
+
+/* Контейнер для кнопки назад */
+.back-container {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #ecf0f1;
+}
+
+/* Ссылка назад */
+a {
+    display: inline-block;
+    background-color: #3498db;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    text-align: center;
+}
+
+a:hover {
+    background-color: #2980b9;
+    text-decoration: none;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Сообщения */
+p {
+    text-align: center;
+    color: #7f8c8d;
+    font-style: italic;
+    padding: 30px;
+    font-size: 16px;
+}
+
+/* Подсветка текущего результата */
+table tr:nth-child(2) {
+    background-color: #e8f4fc;
+    border: 2px solid #3498db;
+}
+
+table tr:nth-child(2):hover {
+    background-color: #d4e9f7;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .header {
+        font-size: 18px;
+        padding: 10px;
+        margin-bottom: 20px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    h3 {
+        font-size: 20px;
+        margin: 25px 0 15px 0;
+    }
+
+    table th,
+    table td {
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    #graph {
+        width: 350px;
+        height: 350px;
+    }
+
+    .graph-container {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    table th,
+    table td {
+        padding: 8px 5px;
+    }
+
+    #graph {
+        width: 300px;
+        height: 300px;
+    }
+
+    a {
+        width: 100%;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .graph-container {
+        padding: 10px;
+    }
+}
+
+/* Дополнительные улучшения */
+main > *:first-child {
+    margin-top: 0;
+}
+
+main > *:last-child {
+    margin-bottom: 0;
+}
+
+/* Анимация появления */
+table {
+    animation: fadeIn 0.5s ease-in;
+}
+
+.graph-container {
+    animation: slideIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Стили для таблицы истории */
+.history-table {
+    margin-top: 10px;
+}
+
+.history-table tr:nth-child(2) {
+    background-color: inherit;
+    border: none;
+}
